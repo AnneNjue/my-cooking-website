@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes | Annie's Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header sticky">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Annie's Kitchen</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About the Chef</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="index.html#tips">Cooking Tips</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero-recipes">
+      <div class="hero-overlay"></div>
+        <h1>Everyday recipes</h1>
+        <p>Browse favorite recipes across Breakfast, Lunch, Dinner, Desserts, Pastries, Drinks, and Healthy Recipes. Click any recipe to see ingredients, nutrition facts, and step-by-step directions.</p>
+      </div>
+    </section>
+
+    <section class="section recipe-filters container">
+      <div class="filters-panel">
+        <div>
+          <label for="recipe-search">Search recipes</label>
+          <input id="recipe-search" type="search" placeholder="Search by recipe title or ingredient" aria-label="Search recipes">
+        </div>
+        <div class="filter-buttons" role="group" aria-label="Recipe categories">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+          <button class="filter-btn" data-filter="lunch">Lunch</button>
+          <button class="filter-btn" data-filter="dinner">Dinner</button>
+          <button class="filter-btn" data-filter="desserts">Desserts</button>
+          <button class="filter-btn" data-filter="pastries">Pastries</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+          <button class="filter-btn" data-filter="healthy">Healthy</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section recipe-categories container" id="recipe-list">
+      <div class="category-section" id="breakfast">
+          <div class="category-header">
+            <h2>start the day</h2>
+            <span>Breakfast</span>
+          </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="breakfast" data-title="Mandazi & Chai Brunch">
+            <img src="images/mandazi and tea.jpg" alt="Mandazi and tea">
+            <div class="card-content">
+              <span class="tag">Breakfast</span>
+              <h3>Mandazi & Chai </h3>
+              <p>Light coconut mandazi served with sweet spiced tea for a cozy morning.</p>
+              <div class="meta-row">
+                <span>15 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=mandazi-chai-brunch">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="breakfast" data-title="Maple Cinnamon Oat Bowl">
+            <img src="images/maple cinamon.jpg" alt="Oat bowl with cinnamon and maple">
+            <div class="card-content">
+              <span class="tag">Breakfast</span>
+              <h3>Maple Cinnamon Oat Bowl</h3>
+              <p>Warm oats swirled with maple, toasted almonds, and a hint of spice.</p>
+              <div class="meta-row">
+                <span>10 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=maple-cinnamon-oat-bowl">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="breakfast" data-title="Citrus Yogurt Parfait">
+            <img src="images/yogurt pafette.jpg" alt="Citrus yogurt parfait">
+            <div class="card-content">
+              <span class="tag">Breakfast</span>
+              <h3>Citrus Yogurt Parfait</h3>
+              <p>Greek yogurt layered with honey, berries, and crunchy almond granola.</p>
+              <div class="meta-row">
+                <span>12 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=citrus-yogurt-parfait">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="breakfast" data-title="Almond Banana Pancakes">
+            <img src="images/almond pancakes.jpg" alt="Almond banana pancakes">
+            <div class="card-content">
+              <span class="tag">Breakfast</span>
+              <h3>Almond Banana Pancakes</h3>
+              <p>Fluffy pancakes made with almond flour and ripe banana.</p>
+              <div class="meta-row">
+                <span>20 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=almond-banana-pancakes">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="breakfast" data-title="Savory Spinach Frittata">
+            <img src="images/spinach frittata.jpg" alt="Spinach frittata">
+            <div class="card-content">
+              <span class="tag">Breakfast</span>
+              <h3>Savory Spinach Frittata</h3>
+              <p>Eggs, greens, and herbs baked into a golden, satisfying dish.</p>
+              <div class="meta-row">
+                <span>25 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=savory-spinach-frittata">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="category-section" id="lunch">
+        <div class="category-header">
+          <h2>Midday meals</h2>
+          <span>Lunch</span>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="lunch" data-title="Nyama Choma Bowl">
+            <img src="images/nyamachoma2.jpg" alt="Nyama choma bowl">
+            <div class="card-content">
+              <span class="tag">Lunch</span>
+              <h3>Nyama Choma Bowl</h3>
+              <p>Smoky grilled beef paired with fresh salad and warm grains.</p>
+              <div class="meta-row">
+                <span>35 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=nyama-choma-bowl">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="lunch" data-title="Tomato Basil Soup">
+            <img src="images/basil soup.jpg" alt="Tomato basil soup">
+            <div class="card-content">
+              <span class="tag">Lunch</span>
+              <h3>Tomato Basil Soup</h3>
+              <p>Silky tomato soup topped with fresh basil and a drizzle of cream.</p>
+              <div class="meta-row">
+                <span>25 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=tomato-basil-soup">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="lunch" data-title="Grilled Chicken Wrap">
+            <img src="images/grilled chickenwrap.jpg" alt="Grilled chicken wrap">
+            <div class="card-content">
+              <span class="tag">Lunch</span>
+              <h3>Grilled Chicken Wrap</h3>
+              <p>Juicy chicken, crisp greens, and tangy dressing rolled into a warm wrap.</p>
+              <div class="meta-row">
+                <span>20 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=grilled-chicken-wrap">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="lunch" data-title="Quinoa Harvest Salad">
+            <img src="images/quinoa harvest.jpg" alt="Quinoa harvest salad">
+            <div class="card-content">
+              <span class="tag">Lunch</span>
+              <h3>Quinoa Harvest Salad</h3>
+              <p>Bright quinoa with roasted vegetables, seeds, and citrus dressing.</p>
+              <div class="meta-row">
+                <span>30 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=quinoa-harvest-salad">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="lunch" data-title="Sweet Potato Grain Bowl">
+            <img src="images/sweetpotato bowl.jpg" alt="Sweet potato grain bowl">
+            <div class="card-content">
+              <span class="tag">Lunch</span>
+              <h3>Sweet Potato Grain Bowl</h3>
+              <p>Roasted sweet potato, greens, and grains in a nutty tahini sauce.</p>
+              <div class="meta-row">
+                <span>35 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=sweet-potato-grain-bowl">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="category-section" id="dinner">
+        <div class="category-header">
+          <h2>End your day right</h2>
+          <span>Dinner</span>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="dinner" data-title="Spaghetti Bolognese">
+            <img src="images/spagheti.jpg" alt="Spaghetti Bolognese">
+            <div class="card-content">
+              <span class="tag">Dinner</span>
+              <h3>Spaghetti Bolognese</h3>
+              <p>Rich meat sauce tossed with al dente spaghetti and finished with parmesan.</p>
+              <div class="meta-row">
+                <span>45 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=spaghetti-bolognese">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="dinner" data-title="Lemon Herb Salmon">
+            <img src="images/salmon.jpg" alt="Lemon herb salmon">
+            <div class="card-content">
+              <span class="tag">Dinner</span>
+              <h3>Lemon Herb Salmon</h3>
+              <p>Juicy salmon fillets with zesty herbs, served with roasted vegetables.</p>
+              <div class="meta-row">
+                <span>30 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=lemon-herb-salmon">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="dinner" data-title="Matoke Stew">
+            <img src="images/matoke.jpg" alt="Matoke stew">
+            <div class="card-content">
+              <span class="tag">Dinner</span>
+              <h3>Matoke Stew</h3>
+              <p>Plantains simmered in coconut tomato sauce with chicken and warm spice notes.</p>
+              <div class="meta-row">
+                <span>55 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=matoke-stew">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="dinner" data-title="Mushroom Risotto">
+            <img src="images/mushroom risotto.jpg" alt="Mushroom risotto">
+            <div class="card-content">
+              <span class="tag">Dinner</span>
+              <h3>Mushroom Risotto</h3>
+              <p>Creamy risotto with wild mushrooms, parmesan, and fresh thyme.</p>
+              <div class="meta-row">
+                <span>40 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=mushroom-risotto">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="dinner" data-title="Chicken Pot Pie">
+            <img src="images/chicken potpie.jpg" alt="Chicken pot pie">
+            <div class="card-content">
+              <span class="tag">Dinner</span>
+              <h3>Chicken Pot Pie</h3>
+              <p>Comforting pie filled with chicken, vegetables, and flaky pastry.</p>
+              <div class="meta-row">
+                <span>50 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=chicken-pot-pie">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="category-section" id="desserts">
+        <div class="category-header">
+          <h2>Sweet-tooth Treats</h2>
+          <span>Desserts</span>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="desserts" data-title="Classic Tiramisu">
+            <img src="images/tiramisu.jpg" alt="Classic Tiramisu">
+            <div class="card-content">
+              <span class="tag">Desserts</span>
+              <h3>Classic Tiramisu</h3>
+              <p>Layered espresso-soaked ladyfingers and mascarpone for an elegant dessert finish.</p>
+              <div class="meta-row">
+                <span>30 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=classic-tiramisu">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="desserts" data-title="Berry Almond Tart">
+            <img src="images/almond tart.jpg" alt="Berry almond tart">
+            <div class="card-content">
+              <span class="tag">Desserts</span>
+              <h3>Berry Almond Tart</h3>
+              <p>Sweet berries nestled in a tender almond crust with crème fraîche.</p>
+              <div class="meta-row">
+                <span>40 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=berry-almond-tart">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="desserts" data-title="Caramel Apple Crumble">
+            <img src="images/apple crumble.jpg" alt="Caramel apple crumble">
+            <div class="card-content">
+              <span class="tag">Desserts</span>
+              <h3>Caramel Apple Crumble</h3>
+              <p>Warm apple filling topped with crunchy oat crumble and caramel drizzle.</p>
+              <div class="meta-row">
+                <span>45 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=caramel-apple-crumble">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="desserts" data-title="Dark Chocolate Mousse">
+            <img src="images/chocolate mousse.jpg" alt="Dark chocolate mousse">
+            <div class="card-content">
+              <span class="tag">Desserts</span>
+              <h3>Dark Chocolate Mousse</h3>
+              <p>Silky mousse with deep chocolate flavor and a light whipped topping.</p>
+              <div class="meta-row">
+                <span>25 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=dark-chocolate-mousse">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="desserts" data-title="Honey Panna Cotta">
+            <img src="images/pana cotta.jpg" alt="Honey panna cotta">
+            <div class="card-content">
+              <span class="tag">Desserts</span>
+              <h3>Honey Panna Cotta</h3>
+              <p>Delicate cream dessert sweetened with honey and topped with berries.</p>
+              <div class="meta-row">
+                <span>20 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=honey-panna-cotta">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="category-section" id="pastries">
+        <div class="category-header">
+          <h2>Baked Treats</h2>
+          <span>Pastries</span>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="pastries" data-title="Cinnamon Swirl Muffins">
+            <img src="images/cinammon muffins.jpg" alt="Cinnamon swirl muffins">
+            <div class="card-content">
+              <span class="tag">Pastries</span>
+              <h3>Cinnamon Swirl Muffins</h3>
+              <p>Soft muffins swirled with cinnamon sugar and finished with a warm glaze.</p>
+              <div class="meta-row">
+                <span>30 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=cinnamon-swirl-muffins">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="pastries" data-title="Cardamom Coconut Buns">
+            <img src="images/cardamon bun.jpg" alt="Cardamom coconut buns">
+            <div class="card-content">
+              <span class="tag">Pastries</span>
+              <h3>Cardamom Coconut Buns</h3>
+              <p>Flaky buns kissed with cardamom and shredded coconut.</p>
+              <div class="meta-row">
+                <span>35 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=cardamom-coconut-buns">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="pastries" data-title="Apricot Oat Scones">
+            <img src="images/oat scones.jpg" alt="Apricot oat scones">
+            <div class="card-content">
+              <span class="tag">Pastries</span>
+              <h3>Apricot Oat Scones</h3>
+              <p>Warm scones studded with dried apricots and golden oats.</p>
+              <div class="meta-row">
+                <span>25 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=apricot-oat-scones">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="pastries" data-title="Hazelnut Chocolate Croissants">
+            <img src="images/Hazelnut Chocolate Croissants.jpg" alt="Hazelnut chocolate croissants">
+            <div class="card-content">
+              <span class="tag">Pastries</span>
+              <h3>Hazelnut Chocolate Croissants</h3>
+              <p>Buttery croissants filled with melted hazelnut chocolate.</p>
+              <div class="meta-row">
+                <span>35 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=hazelnut-chocolate-croissants">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="pastries" data-title="Honey Walnut Danish">
+            <img src="images/Honey Walnut Danish.jpg" alt="Honey walnut danish">
+            <div class="card-content">
+              <span class="tag">Pastries</span>
+              <h3>Honey Walnut Danish</h3>
+              <p>Flaky pastry layered with honey, nuts, and a caramel glaze.</p>
+              <div class="meta-row">
+                <span>40 min</span>
+                <span>Medium</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=honey-walnut-danish">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="category-section" id="drinks">
+        <div class="category-header">
+          <h2>refreshing drinks</h2>
+          <span>Drinks</span>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="drinks" data-title="Iced Cold Brew">
+            <img src="images/Iced Cold Brew.jpg" alt="Iced cold brew">
+            <div class="card-content">
+              <span class="tag">Drinks</span>
+              <h3>Iced Cold Brew</h3>
+              <p>Bold cold brew coffee served over ice for a refreshing pick-me-up.</p>
+              <div class="meta-row">
+                <span>5 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=iced-cold-brew">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="drinks" data-title="Mango Ginger Smoothie">
+            <img src="images/Mango Ginger Smoothie.jpg" alt="Mango ginger smoothie">
+            <div class="card-content">
+              <span class="tag">Drinks</span>
+              <h3>Mango Ginger Smoothie</h3>
+              <p>Fresh mango blended with ginger and creamy almond milk.</p>
+              <div class="meta-row">
+                <span>10 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=mango-ginger-smoothie">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="drinks" data-title="Spiced Chai Latte">
+            <img src="images/Spiced Chai Latte.jpg" alt="Spiced chai latte">
+            <div class="card-content">
+              <span class="tag">Drinks</span>
+              <h3>Spiced Chai Latte</h3>
+              <p>Warm chai steeped with cinnamon, cloves, and creamy milk.</p>
+              <div class="meta-row">
+                <span>12 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=spiced-chai-latte">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="drinks" data-title="Almond Milk Latte">
+            <img src="images/Almond Milk Latte.jpg" alt="Almond milk latte">
+            <div class="card-content">
+              <span class="tag">Drinks</span>
+              <h3>Almond Milk Latte</h3>
+              <p>Smooth espresso with steamed almond milk and a touch of vanilla.</p>
+              <div class="meta-row">
+                <span>8 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=almond-milk-latte">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="drinks" data-title="Citrus Refresher">
+            <img src="images/Citrus Refresher.jpg" alt="Citrus refresher drink">
+            <div class="card-content">
+              <span class="tag">Drinks</span>
+              <h3>Citrus Refresher</h3>
+              <p>Light citrus soda with ginger, mint, and a splash of honey.</p>
+              <div class="meta-row">
+                <span>5 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=citrus-refresher">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="category-section" id="healthy">
+        <div class="category-header">
+          <h2>Healthy Picks</h2>
+          <span>Healthy</span>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="healthy" data-title="Avocado Kale Salad">
+            <img src="images/Avocado Kale Salad.jpg" alt="Avocado kale salad">
+            <div class="card-content">
+              <span class="tag">Healthy</span>
+              <h3>Avocado Kale Salad</h3>
+              <p>A crisp salad with creamy avocado, toasted seeds, and bright lemon vinaigrette.</p>
+              <div class="meta-row">
+                <span>15 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=avocado-kale-salad">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="healthy" data-title="Berry Yogurt Parfait">
+            <img src="images/Berry Yogurt Parfait.jpg" alt="Berry yogurt parfait">
+            <div class="card-content">
+              <span class="tag">Healthy</span>
+              <h3>Berry Yogurt Parfait</h3>
+              <p>Layers of creamy yogurt, berries, and granola make a bright, healthy snack.</p>
+              <div class="meta-row">
+                <span>10 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=berry-yogurt-parfait">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="healthy" data-title="Lentil Veggie Bowl">
+            <img src="images/veggie bowl.jpg" alt="Lentil veggie bowl">
+            <div class="card-content">
+              <span class="tag">Healthy</span>
+              <h3>Lentil Veggie Bowl</h3>
+              <p>Warm lentils, roasted vegetables, and herbs create a filling bowl.</p>
+              <div class="meta-row">
+                <span>30 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★★</div>
+              <a class="btn btn-secondary" href="recipe.html?id=lentil-veggie-bowl">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="healthy" data-title="Zesty Quinoa Salad">
+            <img src="images/Zesty Quinoa Salad.jpg" alt="Zesty quinoa salad">
+            <div class="card-content">
+              <span class="tag">Healthy</span>
+              <h3>Zesty Quinoa Salad</h3>
+              <p>Quinoa tossed with citrus, herbs, and crisp vegetables.</p>
+              <div class="meta-row">
+                <span>20 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=zesty-quinoa-salad">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="healthy" data-title="Baked Sweet Potato Fries">
+            <img src="images/Baked Sweet Potato Fries.jpg" alt="Baked sweet potato fries">
+            <div class="card-content">
+              <span class="tag">Healthy</span>
+              <h3>Baked Sweet Potato Fries</h3>
+              <p>Crisp roasted sweet potato fries seasoned with smoked paprika.</p>
+              <div class="meta-row">
+                <span>30 min</span>
+                <span>Easy</span>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <a class="btn btn-secondary" href="recipe.html?id=baked-sweet-potato-fries">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container load-more-wrap">
+      <button class="btn btn-accent" id="load-more">Load More Recipes</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">Annie's Kitchen</a>
+        <p>A warm cookbook destination for home cooks who crave comforting, premium flavor.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>karendinjue@gmail.com</p>
+        <p>+254 707 623 527</p>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 Annie's Kitchen. Crafted with warmth and premium flavor.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

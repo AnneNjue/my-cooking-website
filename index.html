@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annie's Kitchen | Cookbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"></div>
+  <header class="site-header sticky">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Annie's Kitchen</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About the Chef</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="index.html#tips">Cooking Tips</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-copy container">
+        <span class="eyebrow">A gourmet cookbook</span>
+        <h1>Where Every Recipe Tells a Story... </Story></h1>
+        <p>Indulge in warm, family-inspired recipes and handcrafted dishes designed for every moment of the day.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="recipes.html">Explore Recipes</a>
+          <a class="btn btn-secondary" href="about.html">Meet the Chef</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section category-preview container">
+      <div class="section-head">
+        <span>Recipe categories</span>
+        <h2>Meals for every craving</h2>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-image breakfast-card" href="images/breakfast.jpg">
+          <p>Breakfast</p>
+          <span>Hearty mornings</span>
+        </a>
+        <a class="category-card category-image lunch-card" href="images/lunch.jpg">
+          <p>Lunch</p>
+          <span>Balanced plates</span>
+        </a>
+        <a class="category-card category-image dinner-card" href="images/dinner.jpg">
+          <p>Dinner</p>
+          <span>Rich dinners</span>
+        </a>
+        <a class="category-card category-image desserts-card" href="images/dessert.jpg">  
+          <p>Desserts</p>
+          <span>Sweeter moments</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section featured-recipes container">
+      <div class="section-head">
+        <span>Featured</span>
+        <h2>Signature recipes from our kitchen</h2>
+      </div>
+      <div class="carousel" aria-label="Featured recipes carousel">
+        <button class="carousel-control prev" aria-label="Previous recipe"> > </button>
+        <div class="carousel-track">
+          <article class="recipe-card">
+            <img src="images/caramalized b.pancake.jpg" alt="Caramelized banana pancakes">
+            <div class="card-content">
+              <span class="tag">Breakfast</span>
+              <h3>Caramelized Banana Pancakes</h3>
+              <p>Golden pancakes finished with smoky caramel and toasted pecans.</p>
+              <div class="meta-row">
+                <span>25 min</span>
+                <span>Easy</span>
+              </div>
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img src="images/veggie bowl.jpg" alt="Roasted vegetable grain bowl">
+            <div class="card-content">
+              <span class="tag">Healthy</span>
+              <h3>Roasted Veggie Grain Bowl</h3>
+              <p>Warm grains with roasted autumn vegetables and tahini drizzle.</p>
+              <div class="meta-row">
+                <span>40 min</span>
+                <span>Medium</span>
+              </div>
+            </div>
+          </article>
+          <article class="recipe-card">
+            <img src="images/molten lava cake.jpg" alt="Chocolate lava cake dessert">
+            <div class="card-content">
+              <span class="tag">Dessert</span>
+              <h3>Molten Chocolate Lava Cake</h3>
+              <p>A silky chocolate dessert with an indulgent molten center.</p>
+              <div class="meta-row">
+                <span>35 min</span>
+                <span>Medium</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <button class="carousel-control next" aria-label="Next recipe"> > </button>
+      </div>
+    </section>
+
+    <section class="section trending container">
+      <div class="section-head split-head">
+        <div>
+          <span>Trending</span>
+          <h2>Recipes everyone is talking about</h2>
+        </div>
+        <a class="link-text" href="recipes.html">See all recipes</a>
+      </div>
+      <div class="grid-3">
+        <a class="small-card" href="recipe.html?id=savory-shakshuka-bowl">
+          <img src="images/shakshuka.jpg" alt="Savory shakshuka breakfast">
+          <div>
+            <h3>Savory Shakshuka Bowl</h3>
+            <p>Spiced tomato broth with silky eggs and crusty sourdough.</p>
+          </div>
+        </a>
+        <a class="small-card" href="recipe.html?id=truffle-mushroom-pasta">
+          <img src="images/truffle pasta.jpg" alt="Creamy mushroom pasta">
+          <div>
+            <h3>Truffle Mushroom Pasta</h3>
+            <p>Creamy pasta tossed with mushrooms, herbs, and parmesan dust.</p>
+          </div>
+        </a>
+        <a class="small-card" href="recipe.html?id=espresso-velvet-martini">
+          <img src="images/velvet martini.jpg" alt="Espresso martini drink">
+          <div>
+            <h3>Espresso Velvet Martini</h3>
+            <p>A smooth evening cocktail with deep espresso and chocolate notes.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section spotlight container" id="tips">
+      <div class="section-head split-head">
+        <div>
+          <span>Recipe of the Week</span>
+          <h2>Slow-Braised Short Ribs with Red Wine Jus</h2>
+        </div>
+      </div>
+      <div class="split-panel">
+        <div class="panel-text">
+          <p>Our featured recipe this week. Click Explore to view the full recipe.</p>
+          <a class="btn btn-accent explore-highlight" href="recipe.html?id=slow-braised-short-ribs">Explore Recipe</a>
+        </div>
+        <div class="panel-image">
+          <img src="images/short rib.jpg" alt="Braised short ribs">
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter container">
+      <div class="newsletter-card">
+        <div>
+          <span>Stay Inspired</span>
+          <h2>Join the cookbook community</h2>
+          <p>Get seasonal recipes, chef tips, and exclusive kitchen inspiration delivered to your inbox.</p>
+        </div>
+        <form class="newsletter-form" action="#" method="post">
+          <input type="email" placeholder="Enter your email address" aria-label="Email address" required>
+          <button class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section testimonials container">
+      <div class="section-head">
+        <span>Testimonials</span>
+        <h2>Loved by Everyone</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <p>"The recipes feel luxurious yet approachable. Every dish comes out restaurant-worthy."</p>
+          <div>
+            <strong>Brenda M.</strong>
+            <span>Home chef</span>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <p>"I can always find something indulgent and nutritious. The design makes cooking feel like a treat."</p>
+          <div>
+            <strong>Marcus R.</strong>
+            <span>Food blogger</span>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <p>"The chef stories and tips make the cookbook more personal. My family asks for these meals again and again."</p>
+          <div>
+            <strong>Elena K.</strong>
+            <span>Recipe tester</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery container">
+      <div class="section-head split-head">
+        <div>
+          <span>Food gallery</span>
+          <h2>culinary moments</h2>
+        </div>
+        <a class="link-text" href="recipes.html">Browse more</a>
+      </div>
+      <div class="gallery-grid">
+        <img src="images/culinary1.jpg" alt="Chocolate drink">
+        <img src="images/culinary2.jpg" alt="Breakfast table">
+        <img src="images/culinary3.jpg" alt="Dessert spread">
+        <img src="images/culinary4.jpg" alt="Patisserie treats">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">Annie's Kitchen</a>
+        <p>A warm cookbook destination for home cooks who crave comforting, premium flavor.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>karendinjue@gmail.com</p>
+        <p>+254 707 623 527</p>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 Annie's Kitchen. Crafted with warmth and premium flavor.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

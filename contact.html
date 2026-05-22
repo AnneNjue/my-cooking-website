@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Annie's Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header sticky">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Annie's Kitchen</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About the Chef</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="index.html#tips">Cooking Tips</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <span>Get in touch</span>
+        <h1>Let's create something delicious together</h1>
+        <p>Questions, collaborations, or custom recipe requests? Send a message and we’ll respond with flavor.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section container">
+      <div class="contact-grid">
+        <div class="contact-info-panel">
+          <h2>Contact details</h2>
+          <p>We are here to help you discover the perfect recipe or plan your next culinary creation.</p>
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p>karendinjue@gmail.com</p>
+          </div>
+          <div class="contact-card">
+            <h3>Phone</h3>
+            <p>+254 707 623 527</p>
+          </div>
+          <div class="contact-card">
+            <h3>Follow</h3>
+            <div class="social-links">
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+              <a href="#">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us about your request" required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">Annie's Kitchen</a>
+        <p>A warm cookbook destination for home cooks who crave comforting, premium flavor.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>karendinjue@gmail.com</p>
+        <p>+254 707 623 527</p>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 Annie's Kitchen. Crafted with warmth and premium flavor.</p>
+    </div>
+  </footer>
+
+  <button class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
